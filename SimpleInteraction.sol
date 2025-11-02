@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Commit test: modification mineure pour GitHub
 
 pragma solidity ^0.8.17;
 
@@ -22,8 +23,9 @@ contract SimpleInteraction {
         uint256 len = _userCounts[user].length;
         return len == 0 ? 0 : _userCounts[user][len - 1];
     }
-
 }
+
+
 
 
 
